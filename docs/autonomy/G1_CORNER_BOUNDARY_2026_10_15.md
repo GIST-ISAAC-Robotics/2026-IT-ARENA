@@ -317,7 +317,7 @@ C2 기록 준비 뒤에는 같은 길이 함수를 다시 조절하지 않고, *
 
 ### 7.1 실행 조건과 결과
 
-05:30 KST 예약으로 재개했다. GPT 주 에이전트가 설계·구현·분석·검토, GPT-6 Luna가 실행·대기·회수를 담당했다. 이전 미커밋 변경과 실패 원본을 유지했고 Clarisse/Claude·Sol·Jetson은 사용하지 않았다.
+05:30 KST 예약으로 재개했다. GPT 주 에이전트가 설계·구현·분석·검토, GPT-6 Luna가 실행·대기·회수를 담당했다. 이전 미커밋 변경과 실패 원본을 유지했고 Claude·Sol·Jetson은 사용하지 않았다.
 
 [고정 실행 묶음](../../artifacts/validation/2026-10-16/g1_corridor_solo_v1/README.md)은 이전 단독 시험의 슬롯 3·순차 C1 10 Hz·both 운동 보정·50 Hz 제어·virtual MCU·단일 모터축 28카운트/15:1/65 mm·G1 상한 1.0 m/s·방지턱 해제를 유지했다. `corner_distance_candidate`, `per_ray_candidate`, 판단 기록에 **`--g1-corridor-fallback`만 명시적으로 연결**했다. 기본값과 독립 보호층은 그대로다. 빌드 전 기존 910파일 manifest/후속 계약을 대조하고 새 577파일 snapshot을 보존했다. 두 패키지 colcon 빌드/import 성공 뒤 승인된 주행 **1회만** 수행했다.
 
