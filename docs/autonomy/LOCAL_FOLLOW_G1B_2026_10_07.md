@@ -626,7 +626,7 @@ c1·c2는 스폰 iteration이 2/3으로 달랐고 c2는 무효였다. 그래서 
 
 ## 10/11 추가 — 초기 차량 포함·paused 준비 관문
 
-사용자 후속 지정에 따라 GPT 주 에이전트가 설계·구현·분석을, GPT-6 Luna가 시뮬 실행·대기·결과 회수를 맡았다. 앞으로도 Clarisse 없이 GPT가 작업하면 이 실행 분담을 기본으로 사용한다.
+사용자 후속 지정에 따라 GPT 주 에이전트가 설계·구현·분석을, GPT-6 Luna가 시뮬 실행·대기·결과 회수를 맡았다. 앞으로도 Claude 없이 GPT가 작업하면 이 실행 분담을 기본으로 사용한다.
 
 `evaluation_startup:=embedded_paused`(평가기 `--evaluation-startup embedded_paused`)를 평가 전용으로 추가했다. 완성된 동일 차량을 실행 사본 월드에 슬롯 pose(z=0.01)로 포함하고 paused로 시작한다. 평가기는 sim 0/paused stats, ROS publisher·독립 보호 경로·ARM/STOP 서비스, gz 추적 및 접촉 reader 연결을 확인한 뒤 [Gazebo world control](https://gazebosim.org/api/sim/8/pause_run_simulation.html)로 시작한다. 첫 추적/센서 수신·정지는 실행 후 별도로 감사한다. 고정 시간 대기를 준비 완료로 취급하지 않는다. 기존 서비스 스폰이 기본이고, 보호 타이머·같은 stamp 거부·물리/센서/구동식은 그대로다.
 
