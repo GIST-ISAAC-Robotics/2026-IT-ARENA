@@ -107,7 +107,7 @@ Fusion 차량 모델로 제작한 야외 서킷 콘셉트 샷입니다. 노면�
 | 설계 자료 | 확인할 내용 |
 |---|---|
 | [**11/14 제작 기준 STEP·회로도 다운로드**](https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA/releases/tag/final-design-2026.11.14) | 전체 조립품 STEP과 ESP32 배선 PNG |
-| [**Fusion 편집용 원본 다운로드**](https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA/releases/tag/fusion-cad-2026-11-18) | 팀 조립 원본 v34 · 홍보용 조립본 v6·v7. 각 F3Z에 참조 부품을 포함한 F3D 23개가 들어 있습니다. |
+| [**Fusion 편집용 원본 다운로드**](https://github.com/GIST-ISAAC-Robotics/2026-IT-ARENA/releases/tag/fusion-cad-2026-11-18) | 팀 조립 원본 v34 · 홍보용 조립본 v7. 각 F3Z에 참조 부품을 포함한 F3D 23개가 들어 있습니다. |
 | [확정 패키징](docs/hardware/PACKAGING_FINAL_2026_11_13.md) · [11/14 제작 기준 대조](docs/hardware/PACKAGING_CAD_COMPARE_2026_11_14.md) | 원본 해시, 기구 치수, 센서 가림, 제작 변경 |
 | [조향 설계](docs/hardware/STEERING_FUSION_2026_11_13.md) · [장착 후 수동 3점 기록](docs/hardware/MOUNTED_SERVO_SETUP_2026_11_14.md) | CAD 조향 관계와 실제 서보 위치 측정 |
 | [층별 배선 배치](docs/hardware/WIRING_LAYERS_2026_11_13.md) | 전원보드·제어보드·센서 배치와 하네스 경로 |
